@@ -64,6 +64,10 @@ log are stored in `~/FileCompressionManager/`, created automatically.
 
 | Name | Roll number |
 |---|---|
-| [Full name] | [Roll no.] |
+| Abdul Rehman | 24-arid-4924 |
+| Anas Rahim | 24-arid-4956 |
+| Ahsan Ameer | 24-arid-5000 |
+| Samiullah Mubashar | 24-arid-5043 |
+| Abubakr Riaz | 24-arid-4992 |
 
 Course: Operating Systems (CSC 355), [University], [Semester].
